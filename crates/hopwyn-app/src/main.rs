@@ -1,5 +1,7 @@
 //! Hopwyn desktop app.
 
+// Only the Linux app uses this so far; other platforms still build and test it.
+#[cfg_attr(not(target_os = "linux"), allow(dead_code))]
 mod pairing_net;
 
 #[cfg(target_os = "linux")]
