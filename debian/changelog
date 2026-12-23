@@ -1,3 +1,10 @@
+hopwyn (0.3.2-0ppa1) resolute; urgency=medium
+
+  * Move the Android store listing to where F-Droid reads it. No change to
+    the app.
+
+ -- Dhivakar R (Dhiva-Labs) <dhivakar1010@gmail.com>  Wed, 23 Dec 2026 23:20:00 +0530
+
 hopwyn (0.3.1-0ppa1) resolute; urgency=medium
 
   * On GNOME, no permission dialog any more: not at startup, and not
